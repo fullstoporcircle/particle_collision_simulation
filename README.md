@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 2D Particle Collision Simulation
 
 A real-time particle system written in C++17 with SFML, featuring elastic collisions between particles and boundaries.
@@ -25,3 +26,4 @@ A real-time particle system written in C++17 with SFML, featuring elastic collis
 ### Build (MinGW)
 ```bash
 g++ -std=c++17 main.cpp -o particle -I/path/to/sfml/include -L/path/to/sfml/lib -lsfml-graphics -lsfml-window -lsfml-system
+=======
